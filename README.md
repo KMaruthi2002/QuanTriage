@@ -36,6 +36,8 @@ And unlike most QML demos that stop at a single accuracy number, the classifiers
    real-device decoherence.
 4. **They explain themselves.** Permutation importance shows which inputs drive each prediction.
 
+🎬 **[Watch the 1-minute explainer](demo/QuanTriage_Explainer.mp4)**
+
 ---
 
 ## Architecture: how it all fits together
