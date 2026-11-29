@@ -406,8 +406,11 @@ src/qml_oncology/
 │   └── predict_seg.py / localize_msd.py   inference + 3-D render of predictions
 └── examples/              runnable demos (also exposed as qml-oncology-* console scripts)
 app.py / studio.py         Streamlit apps (live dashboard + bring-your-own-data training studio)
-pyproject.toml             package metadata + extras (imaging / hardware / app / all)
+pyproject.toml             package metadata + extras (imaging / hardware / app / dev / all)
+tests/                     pytest suite for the evaluation toolkit (run in CI)
 ```
+
+Run the tests with `pip install -e ".[dev]" && pytest`.
 
 **Data note:** scikit-learn encodes the target as malignant=0/benign=1; we relabel so
 **malignant = 1 (positive class)**, which makes "sensitivity/recall" mean "fraction of real
